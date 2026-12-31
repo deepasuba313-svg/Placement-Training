@@ -11,10 +11,10 @@ class person{
 	}
 }
 
-class Employee extends person{
+class Employees extends person{
 	 int employeeId;
 	 double salary;
-	 Employee(String name,int age , int employeeId, double salary)
+	 Employees(String name,int age , int employeeId, double salary)
 	 {
 		 super(name, age);
 		 this.employeeId=employeeId;
@@ -23,13 +23,19 @@ class Employee extends person{
 	 }	
 }
 
-class Manager extends Employee{
+class Managers extends Employee{
 	String dept;
-	Manager(String name,int age , int employeeId, double salary,String dept)
+	Managers(String name,int age , int employeeId, double salary,String dept)
 	{
 		super(name,age,employeeId,salary);
 		this.dept=dept;
 		 System.out.println("Manager constructor is called");
+	}
+	
+	void display()
+	{
+		System.out.println("Name : "+name);
+		
 	}
 	
 }
