@@ -35,6 +35,10 @@ class Managers extends Employee{
 	void display()
 	{
 		System.out.println("Name : "+name);
+		System.out.println("Age : "+age);
+		System.out.println("EmployeeId : "+employeeId);
+		System.out.println("Salary : "+salary);
+		System.out.println("Department : "+dept);
 		
 	}
 	
@@ -44,7 +48,7 @@ public class RealTimePerson {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Manager m=new Manager("Kannan", 20, 101, 25000,"Maintenance");
-		
+		m.display();
 	}
 
 }
