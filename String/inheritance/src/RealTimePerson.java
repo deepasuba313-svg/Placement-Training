@@ -23,7 +23,7 @@ class Employees extends person{
 	 }	
 }
 
-class Managers extends Employee{
+class Managers extends Employees{
 	String dept;
 	Managers(String name,int age , int employeeId, double salary,String dept)
 	{
