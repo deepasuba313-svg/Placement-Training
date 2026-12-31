@@ -47,7 +47,7 @@ public class RealTimePerson {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		Manager m=new Manager("Kannan", 20, 101, 25000,"Maintenance");
+		Managers m=new Managers("Kannan", 20, 101, 25000,"Maintenance");
 		m.display();
 	}
 
